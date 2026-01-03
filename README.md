@@ -53,7 +53,7 @@ http://localhost:3000/login.html
 
 #### - Inscris toi
 
-### 7. Test sur dans le navigateur
+### 7. Test sur  le navigateur
 utilise 2 navigateur différent (ex: chrome et firefox)
 utilisateur dans chrome (ex: Pablo)
 utilisateur dans firefox (ex: Emi)
@@ -66,11 +66,11 @@ De vita ny chocolat!
 
 ##  Équipe
 #### PABLO Y IARIVO 
-      *** Responsable de l'appel vocaux ***
+       Responsable de l'appel vocaux 
 #### RABESON FENITRA EMILIAH
-      *** Responsable de l'inscription et l'authentification ***
+       Responsable de l'inscription et l'authentification 
 #### RAZAFIMAHARO TIAVINA HERIMIAINA GABRIELLE
-      *** Responsable de la messagerie instatanée ***
+       Responsable de la messagerie instatanée 
 
 
 ## Fonctionnalités
