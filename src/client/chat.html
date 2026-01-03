@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat - VoIP</title>
+    <link rel="stylesheet" href="css/chat.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="user-info">
+            <div class="user-avatar">👤</div>
+            <div class="user-details">
+              <h3 id="current-user-name">Chargement...</h3>
+              <span class="status-indicator online">En ligne</span>
+            </div>
+          </div>
+          <button class="btn-logout" id="logout-btn" title="Déconnexion">
+            D
+          </button>
+        </div>
+        <div class="sidebar-content">
+          <button class="btn-global-chat" id="global-chat-btn">
+            💬 Chat de groupe
+          </button>
+
+          <h4>Utilisateurs en ligne (<span id="online-count">0</span>)</h4>
+          <div id="users-list" class="users-list">
+            <p class="loading">Connexion...</p>
+          </div>
+        </div>
+      </aside>
+      <main class="main-content">
+        <div class="chat-header">
+          <h2 id="chat-title">💬 Message de groupe</h2>
+          <button class="btn-toggle-sidebar" id="toggle-sidebar">☰</button>
+        </div>
+        <div id="messages-container" class="messages-container">
+          <div class="welcome-message">
+            <h3>Bienvenue sur VoIP Chat !</h3>
+            <p>Commence à discuter ou appelle quelqu'un</p>
+          </div>
+        </div>
+        <div class="message-input-container">
+          <form id="message-form">
+            <input
+              type="text"
+              id="message-input"
+              placeholder="Écris ton message..."
+              autocomplete="off"
+              maxlength="500"
+            />
+            <button type="submit" class="btn-send">📨 Envoyer</button>
+          </form>
+        </div>
+      </main>
+    </div>
+    <!-- Panel d'appel -->
+    <div id="call-panel" class="call-panel">
+      <div class="call-content">
+        <div class="call-avatar">📞</div>
+        <h3 id="call-user-name">Appel en cours...</h3>
+        <p id="call-status">En attente de réponse...</p>
+        <div id="call-timer" class="call-timer">00:00</div>
+        <div class="call-controls">
+          <button class="btn-call-end" id="end-call-btn">❌ Raccrocher</button>
+        </div>
+      </div>
+    </div>
+    <!-- Audio distant (WebRTC) -->
+    <audio id="remote-audio" autoplay></audio>
+
+    <script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/socket.js"></script>
+    <script src="js/webrtc.js"></script>
+    <script src="js/chat.js"></script>
+  </body>
+</html>

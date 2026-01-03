@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connexion - VoIP Chat</title>
+    <link rel="stylesheet" href="css/auth.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <div class="auth-card">
+        <div class="auth-header">
+          <h1>VoIP Chat</h1>
+          <p>Messagerie instantanée & Appels vocaux</p>
+        </div>
+
+        <div class="auth-form">
+          <h2>Connexion</h2>
+          <form id="login-form">
+            <div class="input-group">
+              <label for="identifier">Email, téléphone ou pseudo</label>
+              <input
+                type="text"
+                id="identifier"
+                name="identifier"
+                placeholder="Entrez votre identifiant"
+                required
+                autocomplete="username"
+              />
+            </div>
+            <div class="input-group">
+              <label for="password">Mot de passe</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Entrez votre mot de passe"
+                required
+                autocomplete="current-password"
+              />
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <span class="btn-text">Se connecter</span>
+              <span class="btn-loader" style="display: none">...</span>
+            </button>
+          </form>
+          <p class="auth-switch">
+            Pas de compte ? <a href="register.html">S'inscrire</a>
+          </p>
+        </div>
+
+        <div id="error-message" class="error-message"></div>
+      </div>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
